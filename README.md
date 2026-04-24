@@ -25,15 +25,13 @@ A **Streamlit web application** for automated analysis of LC/MS `.rpt` data file
 
 ## Screenshots
 
-> 📸 *Add screenshots to the `screenshots/` folder and update the paths below.*
-
-| Main UI | Plate heatmap | Pie charts |
-|---|---|---|
-| ![Main UI](screenshots/main_ui.png) | ![Plate heatmap](screenshots/heatmap.png) | ![Pie charts](screenshots/pie_charts.png) |
+| Configuration menu |
+|---|
+| ![Configuration menu](screenshots/main_ui.png) |
 
 | Conversion map | Confidence map |
 |---|---|
-| ![Conversion map](screenshots/conversion.png) | ![Confidence map](screenshots/confidence.png) |
+| ![Yield map](screenshots/yield.png) | ![Confidence map](screenshots/confidence.png) |
 
 ---
 
