@@ -2,13 +2,13 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.38-red?logo=streamlit)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-PolyForm%20NC%201.0-orange)
 
-A **Streamlit web application** for automated analysis of LC/MS `.rpt` data files produced by Empower / Waters instruments. It parses raw report files, automatically assigns chemical roles (SM, Product, Side-Product, IS) to chromatographic peaks via m/z matching, and produces publication-ready plate heatmaps and pie charts.
+A **Streamlit web application** for automated analysis of LC/MS `.rpt` data files. It parses raw report files, automatically assigns chemical roles (SM, Product, Side-Product, IS) to chromatographic peaks via m/z matching, and produces publication-ready plate heatmaps and pie charts.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Details |
 |---|---|
@@ -23,7 +23,22 @@ A **Streamlit web application** for automated analysis of LC/MS `.rpt` data file
 
 ---
 
-## 📂 Project Structure
+## Screenshots
+
+> 📸 *Add screenshots to the `screenshots/` folder and update the paths below.*
+
+| Main UI | Plate heatmap | Pie charts |
+|---|---|---|
+| ![Main UI](screenshots/main_ui.png) | ![Plate heatmap](screenshots/heatmap.png) | ![Pie charts](screenshots/pie_charts.png) |
+
+| Conversion map | Confidence map |
+|---|---|
+| ![Conversion map](screenshots/conversion.png) | ![Confidence map](screenshots/confidence.png) |
+
+---
+
+## Project Structure
+
 
 ```
 LCMS_Analysis_Tool/
@@ -42,7 +57,7 @@ LCMS_Analysis_Tool/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Local (Python ≥ 3.10)
 
@@ -81,10 +96,10 @@ Open <http://localhost:8011> in your browser.
 
 ---
 
-## 📋 Input Files
+## Input Files
 
 ### 1. RPT file (required)
-A Waters Empower `.rpt` export containing `[SAMPLE]`, `[PEAK]`, and `[RESULTS]` / `[MASS]` sections.
+A `.rpt` export containing `[SAMPLE]`, `[PEAK]`, and `[RESULTS]` / `[MASS]` sections.
 
 ### 2. Mapping file (optional, TSV / CSV)
 Assigns chemical formulas and roles to each well position. Expected columns:
@@ -99,7 +114,7 @@ Role dropdowns (SM, Prod, SideProd, IS) are shown per column in the UI.
 
 ---
 
-## 🔬 Analysis Workflow
+## Analysis Workflow
 
 ```
 Upload .rpt  ──►  Parse (sample / peak / MS tables)
@@ -108,7 +123,7 @@ Upload .rpt  ──►  Parse (sample / peak / MS tables)
                        │           Proximity fallback (±0.05 min)
                        │
               Auto-assign roles ◄── RPT-confirmed m/z  (priority)
-                       │            Top-5 m/z match     (fallback)
+                       │            Top-5 m/z match     
                        │
               Compute metrics ───► Conversion %
                        │           Yield % (with IS)
@@ -123,7 +138,7 @@ Upload .rpt  ──►  Parse (sample / peak / MS tables)
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 | Session parameter | Default | Description |
 |---|---|---|
@@ -137,18 +152,7 @@ Upload .rpt  ──►  Parse (sample / peak / MS tables)
 
 ---
 
-## 🤝 Contributing
+## License
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions and guidelines.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE) — free for non-commercial use; commercial use requires explicit written permission from the author.
 
----
-
-## 📜 Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for version history.
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
